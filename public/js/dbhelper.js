@@ -180,7 +180,8 @@ class DBHelper {
    * Restaurant image URL.
    */
   static imageUrlForRestaurant(restaurant) {
-    return (`/img/${restaurant.photograph}`);
+    const photograph = restaurant.photograph || restaurant.id;
+    return (`/img/${photograph}.jpg`);
   }
 
   /**
